@@ -2,6 +2,7 @@
 
 - 🖥️ Programming in Java, C, C++, JavaScript, HTML, CSS
 - 💻 Learning C#, NextJS, OpenGL and Python
+- 💻 Learning Gamedevelopment in Unity
 - ⛏️ Working with tools like Docker and JetBrains IDE's
 - 📜 Studied and graduated Havo N&T/N&G
 - 🏫 Software- and Hardware engineer student at Hogeschool Rotterdam
