@@ -1,14 +1,11 @@
 # 👋 Hi there!
 
 - 🖥️ Programming in Java, C, C++, JavaScript, HTML, CSS
-- 💻 Learning C#, NextJS, OpenGL and Python
-- 💻 Learning Gamedevelopment in Unity
+- ⚙️ Interested in Controls Engineering, Electrical Engineering and PLC programming
 - ⛏️ Working with tools like Docker and JetBrains IDE's
 - 📜 Studied and graduated Havo N&T/N&G
-- 🏫 Software- and Hardware engineer student at Hogeschool Rotterdam
-- 🔊 Audio-visual technician at MM Licht&Geluid
-
-- Current projects: [Peblar Connect](https://github.com/mverk/peblar-connect)
+- 🏫 Third year Software- and Hardware engineer student at Hogeschool Rotterdam
+- 🔊 Audio-visual technician at [MM Licht&Geluid](https://mm-licht-geluid.nl) and [MVERK AV](https://mverk.nl)
 
 - For more info: [engineering.mverk.nl](https://engineering.mverk.nl)
 -------------------------------------------------
