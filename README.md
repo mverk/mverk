@@ -9,7 +9,7 @@
 - For more info: [engineering.mverk.nl](https://engineering.mverk.nl)
 -------------------------------------------------
 ### Active Projects
-- 🎚️ Working on Modula Broadcast, A radio broadcasting platform/ecosystem
+- 🎚️ Working on Modula Broadcast, A radio broadcasting platform/ecosystem<br>
   More info: [Modula Broadcast](https://www.modulabroadcast.com/)
 -------------------------------------------------
 ### Contact me
