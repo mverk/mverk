@@ -1,6 +1,7 @@
 # 👋 Hi there!
 
-- 🖥️ Programming in Java, C, C++, JavaScript, HTML, CSS and Haskell
+- 🖥️ Programming in Java, (Embedded) C, (Embedded) C++, JavaScript, HTML, CSS, StructuredText and ISaGRAF
+- 📚 Learning Dart/Flutter and Rust
 - ⚙️ Interested in Controls Engineering, Electrical Engineering and PLC programming
 - 📜 Studied and graduated Havo N&T/N&G
 - 🏫 Third year Software- and Hardware engineer student at Hogeschool Rotterdam
